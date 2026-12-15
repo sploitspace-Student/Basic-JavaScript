@@ -7,6 +7,12 @@ WELCOME TO SPLOIT SPACE Repository!
  ███████║
  ╚══════╝
 
+INSTALL FILE
+
+```bash
+https://github.com/sploitspace-Student/Basic-JavaScript.git
+```
+
 Belajar JavaScript
 
 
